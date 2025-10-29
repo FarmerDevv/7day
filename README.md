@@ -1,2 +1,2 @@
-# 7day
-7day is reverse shell tool(from windows powershell )
+# 7shell
+7shell is reverse shell tool(from windows powershell )
